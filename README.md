@@ -4,6 +4,13 @@ Recreations in R of figures from Harper, Riddell & King, *Declining Life Expecta
 
 Article: https://www.annualreviews.org/content/journals/10.1146/annurev-publhealth-082619-104231
 
+## Assignment Instructions
+
+1. Students will be provided with a paper whose data are publicly available.
+2. They will be expected to reproduce the findings from the paper, including tables and visualizations. Students will be expected to annotate and describe what is shown in the article, including a brief abstract and summary of the paper.
+3. Students will then produce two visualizations for the public, e.g., for the NYTimes or Washington Post readership. Students will similarly briefly describe the paper for the public.
+4. Students should submit their final reports as a PDF and a heavily annotated replication archive that illustrates the steps taken.
+
 ## Contents
 
 | Folder | What's inside |
